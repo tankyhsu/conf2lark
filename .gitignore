@@ -1,0 +1,15 @@
+.serena/
+.claude/
+.gemini/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+checkpoint.json
+migrate.log
+att/
+temp_*.html
+temp_*.md
+migration_report.csv
+migration_state.json
+.env
