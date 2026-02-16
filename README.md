@@ -58,3 +58,13 @@ python conf2lark.py --root 123456789 --space SPACEKEY --force
   - 导入 Docx 后在 post-process 阶段，通过 Docx Block API 插入 `block_type=40` 的 `add_ons`（即「文本绘图」组件），并写入 `record.data` 为原始 Mermaid 源码，让飞书侧渲染（支持 Mermaid 各类语法：flowchart/sequence/class/state/er/gantt/pie/mindmap 等）。
   - 该组件的 `component_type_id` 在不同租户可能不同；本项目当前使用在某租户中观测到的 `blk_631fefbbae02400430b8f9f4`。如需迁移到其它租户，请先在飞书文档里手工插入一个「文本绘图」块，再用 `GET /docx/v1/documents/{doc_token}/blocks` 找到 `block_type=40` 并取其 `component_type_id` 替换。
 - **表格与宏**：HTML 表格会尝试转换为 Markdown 表格，复杂宏（DrawIO/Gliffy）会保留占位文字，需后续手工处理。
+
+---
+
+## 推荐：SiliconFlow 免费 AI 模型
+
+如果你在使用 AI 相关的开发工具，推荐 [SiliconFlow（硅基流动）](https://siliconflow.cn)，提供多种免费模型（向量嵌入、OCR、LLM 等）。
+
+通过推荐链接注册可获得额外赠送额度：**https://cloud.siliconflow.cn/i/UzI0F3Xv**
+
+<img src="siliconflow-qr.png" alt="SiliconFlow 二维码" width="200">
